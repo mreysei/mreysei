@@ -100,7 +100,7 @@ His work rests on **three pillars**: *rigorous technical development, team mento
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
-  <img src="assets/activity-dark.svg" width="100%" alt="10,309 contributions since 2016, 15 days in the longest streak, 47 repositories on GitHub. Languages: TypeScript 72.3%, Dart 12%, CSS 4.2%, JavaScript 3.8%, Other 7.7%">
+  <img src="assets/activity-dark.svg" width="100%" alt="10,736 contributions since 2016, 15 days in the longest streak, 47 repositories on GitHub. Languages: TypeScript 73.4%, Dart 11.4%, CSS 4.3%, JavaScript 3.6%, Other 7.3%">
 </picture>
 
 </div>
